@@ -1,0 +1,6 @@
+{
+  "name": "Fashion & Fashion",
+  "description": "Pakistani men's clothing brand established in 2016 in Karachi, offering shalwar kameez, kurtas, waistcoats, casual wear, formal wear, unstitched fabric, and luxury Eid collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
